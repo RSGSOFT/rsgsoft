@@ -1,0 +1,51 @@
+<?php
+
+// Only the rules the admin forms use. English comes from the framework. Needs a native-speaker check.
+return [
+    'accepted' => 'Поле «:attribute» необходимо принять.',
+    'array' => 'Поле «:attribute» должно быть списком.',
+    'boolean' => 'Поле «:attribute» должно быть «да» или «нет».',
+    'date' => 'В поле «:attribute» должна быть корректная дата.',
+    'decimal' => 'В поле «:attribute» должно быть знаков после запятой: :decimal.',
+    'distinct' => 'В поле «:attribute» есть повторяющееся значение.',
+    'email' => 'В поле «:attribute» должен быть корректный email.',
+    'enum' => 'Выбранное значение поля «:attribute» недопустимо.',
+    'exists' => 'Выбранное значение поля «:attribute» недопустимо.',
+    'file' => 'Поле «:attribute» должно быть файлом.',
+    'gt' => [
+        'array' => 'В поле «:attribute» должно быть больше элементов: :value.',
+        'file' => 'Файл «:attribute» должен быть больше :value КБ.',
+        'numeric' => 'Значение поля «:attribute» должно быть больше :value.',
+        'string' => 'В поле «:attribute» должно быть больше символов: :value.',
+    ],
+    'image' => 'Поле «:attribute» должно быть изображением.',
+    'in' => 'Выбранное значение поля «:attribute» недопустимо.',
+    'integer' => 'В поле «:attribute» должно быть целое число.',
+    'max' => [
+        'array' => 'В поле «:attribute» должно быть не больше элементов: :max.',
+        'file' => 'Файл «:attribute» должен быть не больше :max КБ.',
+        'numeric' => 'Значение поля «:attribute» должно быть не больше :max.',
+        'string' => 'В поле «:attribute» должно быть не больше символов: :max.',
+    ],
+    'mimes' => 'Файл «:attribute» должен быть одного из типов: :values.',
+    'min' => [
+        'array' => 'В поле «:attribute» должно быть не меньше элементов: :min.',
+        'file' => 'Файл «:attribute» должен быть не меньше :min КБ.',
+        'numeric' => 'Значение поля «:attribute» должно быть не меньше :min.',
+        'string' => 'В поле «:attribute» должно быть не меньше символов: :min.',
+    ],
+    'numeric' => 'В поле «:attribute» должно быть число.',
+    'regex' => 'Поле «:attribute» имеет неверный формат.',
+    'required' => 'Заполните поле «:attribute».',
+    'required_without' => 'Заполните поле «:attribute», если не указано: :values.',
+    'size' => [
+        'array' => 'В поле «:attribute» должно быть элементов: :size.',
+        'file' => 'Размер файла «:attribute» должен быть :size КБ.',
+        'numeric' => 'Значение поля «:attribute» должно быть равно :size.',
+        'string' => 'В поле «:attribute» должно быть символов: :size.',
+    ],
+    'string' => 'В поле «:attribute» должен быть текст.',
+    'unique' => 'Значение поля «:attribute» уже занято.',
+    'uploaded' => 'Не удалось загрузить файл «:attribute».',
+    'url' => 'В поле «:attribute» должна быть корректная ссылка.',
+];

@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /*/go/
+Disallow: /livewire
+Disallow: /*/search
+
+Sitemap: https://soft.rsg.uz/sitemap.xml

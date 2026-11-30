@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RSG SOFT catalog parts, mockup v1 (design proposal, not production)</title>
+<!-- Mockup only: Google Fonts like theme.html. Production self-hosts the same fonts via @fontsource.
+     Clarifies specs/catalog.md: §3 product card, §4 filter sheet, §7 compare table and tray. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --bg:#f7f5f6;--surface:#fff;--ink:#17151a;--muted:#5f5a63;--line:#e5e0e3;
+  --red:#e51932;--red-ink:#fff;--red-soft:#fde8eb;--ok:#1e8a55;--ok-soft:#e3f4ea;
+  --red-fill:#e51932;--red-fill-hover:#c8142b;--red-text:#c8142b;--ok-text:#176f47;--plate:#fff;
+  --f-display:"Chakra Petch","Segoe UI",system-ui,sans-serif;
+  --f-body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#121014;--surface:#1c191e;--ink:#f3f0f2;--muted:#a8a1ab;--line:#2f2b33;
+  --red:#f0364d;--red-soft:#3a161c;--ok:#4cc488;--ok-soft:#14301f;--red-text:#ff6b7d;--ok-text:#4cc488;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--f-body)}
+h1,h2,h3{font-family:var(--f-display);font-weight:700;line-height:1.12;text-wrap:balance;margin:0}
+:lang(ru) :is(h1,h2,h3){font-family:var(--f-body);font-weight:600;letter-spacing:-.015em}
+h1{font-size:1.7rem}h2{font-size:1.2rem;margin-bottom:12px}h3{font-size:1.08rem;font-weight:600}
+p{margin:0}a{color:inherit}ul{margin:0;padding:0;list-style:none}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.bar{background:#17151a;color:#f3f0f2;font:400 .78rem var(--f-mono);padding:8px 16px}
+.wrap{max-width:1160px;margin:0 auto;padding:24px 16px;display:grid;gap:36px}
+.note{font-size:.82rem;color:var(--muted);margin-bottom:12px;max-width:80ch}
+.tag{font-family:var(--f-mono);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 16px;border-radius:10px;font-weight:600;text-decoration:none;border:1px solid transparent;font-family:inherit;font-size:1rem;cursor:pointer}
+.btn.primary{background:var(--red-fill);color:#fff}
+.btn.ghost{background:var(--surface);border-color:var(--line);color:var(--ink)}
+.btn svg{width:16px;height:16px;flex:none}
+
+/* product card (spec §3) */
+.grid3{display:grid;grid-template-columns:repeat(auto-fill,277px);gap:16px;align-items:stretch}
+.pc{position:relative;display:flex;flex-direction:column;min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;color:var(--ink)}
+.pc:hover{border-color:var(--red)}
+.pc.in{border-color:var(--red);box-shadow:0 0 0 1px var(--red)}
+.pc-media{position:relative;aspect-ratio:16/9;background:var(--bg);border-bottom:1px solid var(--line);border-radius:11px 11px 0 0;overflow:hidden;display:grid;place-items:center}
+.pc-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}
+.pc-media.fallback{background-image:radial-gradient(circle,color-mix(in srgb,var(--muted) 35%,transparent) 1px,transparent 1.5px);background-size:16px 16px}
+.mono-mark{font:500 1.6rem var(--f-mono);color:var(--muted);background:var(--bg);padding:2px 10px;border-radius:6px}
+.plate{display:inline-flex;background:var(--plate);border:1px solid var(--line);border-radius:8px;padding:6px 10px;color:#17151a;font:600 .9rem var(--f-body)}
+.pill{position:absolute;top:8px;left:8px;background:var(--surface);border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:1px 10px;font:500 .7rem var(--f-mono);letter-spacing:.08em;text-transform:uppercase}
+.pc-body{display:flex;flex-direction:column;gap:8px;padding:16px;flex:1;min-width:0}
+.pc-meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px}
+.pc h3 a{text-decoration:none;overflow-wrap:anywhere}
+.pc h3 a::after{content:"";position:absolute;inset:0;border-radius:12px}
+.pc h3 a:focus-visible{outline:0}
+.pc h3 a:focus-visible::after{outline:2px solid var(--red);outline-offset:3px}
+.tagline{font-size:.92rem;line-height:1.45;color:var(--muted);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.chips{display:flex;flex-wrap:wrap;gap:4px}
+.chips li{font:400 .7rem/1.5 var(--f-mono);letter-spacing:.04em;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:1px 8px}
+.pc-foot{margin-top:auto;display:flex;flex-direction:column;gap:8px;padding-top:8px;border-top:1px solid var(--line)}
+.price{font:500 .88rem/1.4 var(--f-mono);font-variant-numeric:tabular-nums;min-height:1.4em}
+.price.muted{color:var(--muted);font-weight:400}
+.price a{position:relative;z-index:1;display:inline-flex;align-items:center;min-height:48px;margin-block:-14px;color:var(--ink);text-underline-offset:3px}
+.pc-actions{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}
+.pc-actions .btn{flex:1 1 auto;position:relative}
+.pc-actions .btn.fake{pointer-events:none}
+.pc-actions .btn.real{z-index:1}
+.cmp{position:relative;z-index:1;display:inline-flex;align-items:center;gap:8px;min-height:48px;font-size:.88rem;cursor:pointer;flex:0 0 auto}
+.cmp input{width:20px;height:20px;margin:0;accent-color:var(--red-fill)}
+.cmp input:not(:checked){appearance:none;background:var(--surface);border:1px solid var(--muted);border-radius:4px}
+
+/* phone frames */
+.phones{display:flex;flex-wrap:wrap;gap:20px;align-items:flex-start}
+.phone{width:360px;height:640px;border:1px solid var(--line);border-radius:16px;background:var(--bg);position:relative;overflow:hidden;flex:none}
+.phone.auto{height:auto;overflow:visible}
+.scrim{position:absolute;inset:0;background:rgb(23 21 26/.55)}
+.sheet{position:absolute;left:0;right:0;bottom:0;max-height:85%;display:flex;flex-direction:column;background:var(--surface);border-radius:16px 16px 0 0}
+.sheet-h{display:flex;justify-content:space-between;align-items:center;padding:4px 4px 4px 16px;border-bottom:1px solid var(--line)}
+.sheet-h b{font:600 1.08rem var(--f-display)}
+.x{width:48px;height:48px;display:grid;place-items:center;background:none;border:0;color:var(--ink);cursor:pointer}
+.x svg{width:20px;height:20px}
+.sheet-b{overflow:auto;padding:0 16px;overscroll-behavior:contain}
+details{border-bottom:1px solid var(--line)}
+summary{display:flex;justify-content:space-between;align-items:center;min-height:48px;font-weight:600;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary small{font:400 .75rem var(--f-mono);color:var(--red-text)}
+.opt{display:flex;align-items:center;gap:12px;min-height:48px;cursor:pointer}
+.opt input{width:20px;height:20px;margin:0;accent-color:var(--red-fill)}
+.opt input:not(:checked){appearance:none;background:var(--surface);border:1px solid var(--muted);border-radius:4px}
+.sheet-f{display:grid;grid-template-columns:1fr 2fr;gap:8px;padding:12px 16px;border-top:1px solid var(--line)}
+.sheet-f .btn{padding-inline:8px;font-size:.95rem}
+.tray{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;gap:8px;padding:12px 16px;background:var(--surface);border-top:1px solid var(--line);min-height:76px}
+.tray .count{font:500 .82rem var(--f-mono);flex:1}
+.tray a.clear{display:inline-flex;align-items:center;min-height:48px;padding-inline:8px;font-size:.88rem;color:var(--muted)}
+
+/* compare (spec §7) */
+.ctable{width:100%;border-collapse:collapse;background:var(--surface);display:block}
+.ctable thead,.ctable tbody{display:block}
+.ctable tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:1px solid var(--line)}
+.ctable thead th{font:600 .82rem/1.25 var(--f-body);text-align:left;padding:8px;overflow-wrap:anywhere;background:var(--surface)}
+.ctable tbody th{grid-column:1/-1;text-align:left;font-weight:500;font-size:.88rem;padding:8px 8px 0}
+.ctable tbody th.g{font:500 .74rem var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--red-text);padding:16px 8px 8px}
+.ctable td{padding:4px 8px 8px;font-size:.82rem;line-height:1.3;overflow-wrap:anywhere}
+.v{display:inline-flex;align-items:flex-start;gap:4px}
+.v svg{width:14px;height:14px;flex:none;margin-top:1px}
+.v.yes{color:var(--ok-text)}.v.no{color:var(--muted)}
+.v.unk{color:var(--muted);font-family:var(--f-mono)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.legend{display:flex;flex-wrap:wrap;gap:4px 12px;padding:8px;font-size:.8rem}
+</style>
+</head>
+<body>
+<div class="bar">MOCKUP v1, design proposal. Not production. [DEMO] = sample content. [PLACEHOLDER] = owner data needed. Card width below = 277px, the narrowest catalog column (viewport 1160+).</div>
+<div class="wrap">
+
+<section>
+  <h1>Catalog parts: card, sheet, compare, tray</h1>
+</section>
+
+<section aria-labelledby="a">
+  <h2 id="a">A. Product card variants (uz and ru strings)</h2>
+  <p class="note">No card has a red button: the grid is many cards in one view. "Batafsil" is drawn as a button but the stretched h3 link is the one real link (one tab stop per card). All text is sample data.</p>
+  <ul class="grid3">
+
+    <li class="pc">
+      <div class="pc-media"><img src="../../content/moysklad/images/5.jpg" alt="" width="480" height="270"></div>
+      <div class="pc-body">
+        <div class="pc-meta"><span class="tag">[PLACEHOLDER: vendor]</span><span class="tag">ERP</span></div>
+        <h3><a href="#">MoySklad</a></h3>
+        <p class="tagline">Kichik va oʻrta biznes uchun bulutli savdo boshqaruvi: sotuv, ombor, chakana savdo va CRM bitta tizimda.</p>
+        <ul class="chips"><li>Bulut</li></ul>
+        <div class="pc-foot">
+          <p class="price muted">Narxi soʻrov boʻyicha</p>
+          <div class="pc-actions"><span class="btn ghost fake" aria-hidden="true">Batafsil</span><label class="cmp"><input type="checkbox"> Solishtirish<span class="sr"> MoySklad</span></label></div>
+        </div>
+      </div>
+    </li>
+
+    <li class="pc" lang="ru">
+      <div class="pc-media fallback"><span class="mono-mark" aria-hidden="true">ДП</span></div>
+      <div class="pc-body">
+        <div class="pc-meta"><span class="tag">[DEMO] Вендор без логотипа</span><span class="tag">POS</span></div>
+        <h3><a href="#">[DEMO] Демо-продукт с очень длинным названием для розничных сетей и складов</a></h3>
+        <p class="tagline">[DEMO] Длинное описание в 120 символов проверяет три строки и обрезку на самой узкой карточке каталога при ширине 277px.</p>
+        <ul class="chips"><li>Облако</li><li>Гибрид</li><li>Web</li><li>Android</li><li>iOS</li><li aria-label="ещё 2">+2</li><li>UZ RU EN</li></ul>
+        <div class="pc-foot">
+          <p class="price">от 1&nbsp;200&nbsp;000&nbsp;сум / бессрочная лицензия</p>
+          <div class="pc-actions"><span class="btn ghost fake" aria-hidden="true">Подробнее</span><label class="cmp"><input type="checkbox"> Сравнить</label></div>
+        </div>
+      </div>
+    </li>
+
+    <li class="pc">
+      <div class="pc-media fallback"><span class="plate">[DEMO] logo</span></div>
+      <div class="pc-body">
+        <div class="pc-meta"><span class="tag">[DEMO] Vendor</span><span class="tag">CRM</span></div>
+        <h3><a href="#">[DEMO] Referral product</a></h3>
+        <p class="tagline">[DEMO] Referral: "Try" leaves the site through /go/slug and is a real ghost button with an external icon.</p>
+        <ul class="chips"><li>Bulut</li><li>Web</li></ul>
+        <div class="pc-foot">
+          <p class="price">$12 / oy dan</p>
+          <div class="pc-actions">
+            <a class="btn ghost real" href="#" rel="sponsored nofollow noopener" target="_blank">Sinab koʻrish <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+            <span class="btn ghost fake" aria-hidden="true">Batafsil</span>
+            <label class="cmp"><input type="checkbox"> Solishtirish</label>
+          </div>
+        </div>
+      </div>
+    </li>
+
+    <li class="pc">
+      <div class="pc-media fallback"><span class="pill">Tez orada</span><span class="mono-mark" aria-hidden="true">CS</span></div>
+      <div class="pc-body">
+        <div class="pc-meta"><span class="tag">[DEMO] Vendor</span><span class="tag">HoReCa</span></div>
+        <h3><a href="#">[DEMO] Coming soon product</a></h3>
+        <p class="tagline">[DEMO] Coming soon: pill on the stage, no price at all, "Ask" link instead of a price request.</p>
+        <ul class="chips"><li>Bulut</li></ul>
+        <div class="pc-foot">
+          <p class="price"><a href="#">Soʻrash</a></p>
+          <div class="pc-actions"><span class="btn ghost fake" aria-hidden="true">Batafsil</span><label class="cmp"><input type="checkbox"> Solishtirish</label></div>
+        </div>
+      </div>
+    </li>
+
+    <li class="pc">
+      <div class="pc-media"><img src="../../content/moysklad/images/9.png" alt="" width="480" height="270"></div>
+      <div class="pc-body">
+        <div class="pc-meta"><span class="tag">[DEMO] Vendor</span><span class="tag">WMS</span></div>
+        <h3><a href="#">[DEMO] Hidden price</a></h3>
+        <p class="tagline">[DEMO] price_display = hidden: no text from the formatter, the slot becomes a "Request a price" link.</p>
+        <ul class="chips"><li>Lokal</li><li>Windows</li></ul>
+        <div class="pc-foot">
+          <p class="price"><a href="#">Narx soʻrash</a></p>
+          <div class="pc-actions"><span class="btn ghost fake" aria-hidden="true">Batafsil</span><label class="cmp"><input type="checkbox"> Solishtirish</label></div>
+        </div>
+      </div>
+    </li>
+
+    <li class="pc in">
+      <div class="pc-media"><img src="../../content/moysklad/images/7.png" alt="" width="480" height="270"></div>
+      <div class="pc-body">
+        <div class="pc-meta"><span class="tag">[DEMO] Vendor</span><span class="tag">POS</span></div>
+        <h3><a href="#">[DEMO] In compare</a></h3>
+        <p class="tagline">[DEMO] In-compare state: ticked box plus a 2px red edge. The label does not change; the tick carries the state.</p>
+        <ul class="chips"><li>Bulut</li><li>Android</li></ul>
+        <div class="pc-foot">
+          <p class="price">1&nbsp;200&nbsp;000&nbsp;soʻm / oy dan</p>
+          <div class="pc-actions"><span class="btn ghost fake" aria-hidden="true">Batafsil</span><label class="cmp"><input type="checkbox" checked> Solishtirish</label></div>
+        </div>
+      </div>
+    </li>
+  </ul>
+</section>
+
+<section aria-labelledby="b">
+  <h2 id="b">B. Filter sheet, compare tray, compare table at 360px</h2>
+  <div class="phones">
+
+    <div class="phone" role="img" aria-label="Filter sheet open over the results at 360 by 640">
+      <div class="scrim"></div>
+      <div class="sheet">
+        <div class="sheet-h"><b>Filtrlar</b><button class="x" aria-label="Yopish"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+        <div class="sheet-b">
+          <details><summary>Soha <small>1</small></summary></details>
+          <details open><summary>Biznes hajmi</summary>
+            <label class="opt"><input type="checkbox"> Mikrobiznes</label>
+            <label class="opt"><input type="checkbox" checked> Kichik biznes</label>
+            <label class="opt"><input type="checkbox"> Oʻrta biznes</label>
+          </details>
+          <details><summary>Joylashtirish</summary></details>
+          <details><summary>Platforma</summary></details>
+          <details><summary>Ishlab chiqaruvchi</summary></details>
+          <details><summary>Bozor</summary></details>
+          <label class="opt" style="font-weight:600"><input type="checkbox"> Faqat narxi koʻrsatilganlar</label>
+        </div>
+        <div class="sheet-f"><a class="btn ghost" href="#">Tozalash</a><button class="btn primary">Natijalarni koʻrsatish</button></div>
+      </div>
+    </div>
+
+    <div class="phone" role="img" aria-label="Compare tray at the bottom of the results at 360 by 640">
+      <div style="padding:16px;color:var(--muted);font-size:.85rem">Results list scrolls here. On list, category and vendor pages the tray takes the place of the sticky consultation bar (same 76px height, so nothing jumps).</div>
+      <div class="tray"><span class="count">2 / 3</span><a class="clear" href="#">Tozalash</a><a class="btn ghost" href="#">Solishtirish</a></div>
+    </div>
+
+    <div class="phone auto" lang="ru">
+      <div class="legend">
+        <span class="v yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>Да</span>
+        <span class="v">◐ Частично</span>
+        <span class="v">+ Платное дополнение</span>
+        <span class="v no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Нет</span>
+        <span class="v unk">— не указано</span>
+      </div>
+      <table class="ctable">
+        <caption class="sr">Сравнение продуктов</caption>
+        <thead><tr><th scope="col">MoySklad</th><th scope="col">[DEMO] Продукт с длинным названием</th><th scope="col">[DEMO] Продукт 3</th></tr></thead>
+        <tbody>
+          <tr><th class="g" scope="rowgroup">Обзор</th></tr>
+          <tr><th scope="row">Цена</th><td>Цена по запросу</td><td>от $12 / месяц</td><td>Скоро</td></tr>
+          <tr><th scope="row">Развёртывание</th><td>Облако</td><td>Облако, гибрид</td><td><span class="v unk"><span aria-hidden="true">—</span><span class="sr">Не указано</span></span></td></tr>
+          <tr><th class="g" scope="rowgroup">Продажи</th></tr>
+          <tr><th scope="row">[DEMO] Офлайн-режим</th>
+            <td><span class="v yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>Да</span></td>
+            <td><span class="v no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Нет</span></td>
+            <td><span class="v unk"><span aria-hidden="true">—</span><span class="sr">Не указано</span></span></td></tr>
+          <tr><th scope="row">[DEMO] Программа лояльности</th>
+            <td><span class="v">◐ Частично</span></td>
+            <td><span class="v">+ Платное дополнение</span></td>
+            <td><span class="v unk"><span aria-hidden="true">—</span><span class="sr">Не указано</span></span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+</section>
+</div>
+</body>
+</html>

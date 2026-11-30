@@ -1,0 +1,51 @@
+<?php
+
+// Only the rules the admin forms use. English comes from the framework. Needs a native-speaker check.
+return [
+    'accepted' => '“:attribute” maydonini tasdiqlang.',
+    'array' => '“:attribute” maydoni roʻyxat boʻlishi kerak.',
+    'boolean' => '“:attribute” maydoni “ha” yoki “yoʻq” boʻlishi kerak.',
+    'date' => '“:attribute” maydonida toʻgʻri sana boʻlishi kerak.',
+    'decimal' => '“:attribute” maydonida verguldan keyin :decimal ta raqam boʻlishi kerak.',
+    'distinct' => '“:attribute” maydonida takroriy qiymat bor.',
+    'email' => '“:attribute” maydonida toʻgʻri email manzili boʻlishi kerak.',
+    'enum' => '“:attribute” uchun tanlangan qiymat notoʻgʻri.',
+    'exists' => '“:attribute” uchun tanlangan qiymat notoʻgʻri.',
+    'file' => '“:attribute” maydoni fayl boʻlishi kerak.',
+    'gt' => [
+        'array' => '“:attribute” maydonida :value tadan koʻp element boʻlishi kerak.',
+        'file' => '“:attribute” fayli :value kilobaytdan katta boʻlishi kerak.',
+        'numeric' => '“:attribute” maydonidagi qiymat :value dan katta boʻlishi kerak.',
+        'string' => '“:attribute” maydonida :value tadan koʻp belgi boʻlishi kerak.',
+    ],
+    'image' => '“:attribute” maydoni rasm boʻlishi kerak.',
+    'in' => '“:attribute” uchun tanlangan qiymat notoʻgʻri.',
+    'integer' => '“:attribute” maydonida butun son boʻlishi kerak.',
+    'max' => [
+        'array' => '“:attribute” maydonida :max tadan ortiq element boʻlmasligi kerak.',
+        'file' => '“:attribute” fayli :max kilobaytdan katta boʻlmasligi kerak.',
+        'numeric' => '“:attribute” maydonidagi qiymat :max dan katta boʻlmasligi kerak.',
+        'string' => '“:attribute” maydonida :max tadan ortiq belgi boʻlmasligi kerak.',
+    ],
+    'mimes' => '“:attribute” fayli quyidagi turlardan biri boʻlishi kerak: :values.',
+    'min' => [
+        'array' => '“:attribute” maydonida kamida :min ta element boʻlishi kerak.',
+        'file' => '“:attribute” fayli kamida :min kilobayt boʻlishi kerak.',
+        'numeric' => '“:attribute” maydonidagi qiymat kamida :min boʻlishi kerak.',
+        'string' => '“:attribute” maydonida kamida :min ta belgi boʻlishi kerak.',
+    ],
+    'numeric' => '“:attribute” maydonida son boʻlishi kerak.',
+    'regex' => '“:attribute” maydonining formati notoʻgʻri.',
+    'required' => '“:attribute” maydonini toʻldiring.',
+    'required_without' => ':values koʻrsatilmagan boʻlsa, “:attribute” maydonini toʻldiring.',
+    'size' => [
+        'array' => '“:attribute” maydonida :size ta element boʻlishi kerak.',
+        'file' => '“:attribute” fayli :size kilobayt boʻlishi kerak.',
+        'numeric' => '“:attribute” maydonidagi qiymat :size boʻlishi kerak.',
+        'string' => '“:attribute” maydonida :size ta belgi boʻlishi kerak.',
+    ],
+    'string' => '“:attribute” maydonida matn boʻlishi kerak.',
+    'unique' => '“:attribute” qiymati allaqachon band.',
+    'uploaded' => '“:attribute” faylini yuklab boʻlmadi.',
+    'url' => '“:attribute” maydonida toʻgʻri havola boʻlishi kerak.',
+];
