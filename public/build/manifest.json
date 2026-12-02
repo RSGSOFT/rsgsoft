@@ -1,0 +1,149 @@
+{
+  "node_modules/@fontsource/chakra-petch/files/chakra-petch-latin-500-normal.woff": {
+    "file": "assets/chakra-petch-latin-500-normal-CnUQnZ4D.woff",
+    "src": "node_modules/@fontsource/chakra-petch/files/chakra-petch-latin-500-normal.woff"
+  },
+  "node_modules/@fontsource/chakra-petch/files/chakra-petch-latin-500-normal.woff2": {
+    "file": "assets/chakra-petch-latin-500-normal-BR1ody1F.woff2",
+    "src": "node_modules/@fontsource/chakra-petch/files/chakra-petch-latin-500-normal.woff2"
+  },
+  "node_modules/@fontsource/chakra-petch/files/chakra-petch-latin-600-normal.woff": {
+    "file": "assets/chakra-petch-latin-600-normal-DQKfcdKo.woff",
+    "src": "node_modules/@fontsource/chakra-petch/files/chakra-petch-latin-600-normal.woff"
+  },
+  "node_modules/@fontsource/chakra-petch/files/chakra-petch-latin-600-normal.woff2": {
+    "file": "assets/chakra-petch-latin-600-normal-DVQm9bgb.woff2",
+    "src": "node_modules/@fontsource/chakra-petch/files/chakra-petch-latin-600-normal.woff2"
+  },
+  "node_modules/@fontsource/chakra-petch/files/chakra-petch-latin-700-normal.woff": {
+    "file": "assets/chakra-petch-latin-700-normal-D1s_c2du.woff",
+    "src": "node_modules/@fontsource/chakra-petch/files/chakra-petch-latin-700-normal.woff"
+  },
+  "node_modules/@fontsource/chakra-petch/files/chakra-petch-latin-700-normal.woff2": {
+    "file": "assets/chakra-petch-latin-700-normal-CnDBPjkL.woff2",
+    "src": "node_modules/@fontsource/chakra-petch/files/chakra-petch-latin-700-normal.woff2"
+  },
+  "node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-cyrillic-400-normal.woff": {
+    "file": "assets/ibm-plex-mono-cyrillic-400-normal-CEL4l2ZJ.woff",
+    "src": "node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-cyrillic-400-normal.woff"
+  },
+  "node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-cyrillic-400-normal.woff2": {
+    "file": "assets/ibm-plex-mono-cyrillic-400-normal-BSMlKf0J.woff2",
+    "src": "node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-cyrillic-400-normal.woff2"
+  },
+  "node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-cyrillic-500-normal.woff": {
+    "file": "assets/ibm-plex-mono-cyrillic-500-normal-Ael50iVv.woff",
+    "src": "node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-cyrillic-500-normal.woff"
+  },
+  "node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-cyrillic-500-normal.woff2": {
+    "file": "assets/ibm-plex-mono-cyrillic-500-normal-Bq9vWWag.woff2",
+    "src": "node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-cyrillic-500-normal.woff2"
+  },
+  "node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-400-normal.woff": {
+    "file": "assets/ibm-plex-mono-latin-400-normal-CvHOgSBP.woff",
+    "src": "node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-400-normal.woff"
+  },
+  "node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-400-normal.woff2": {
+    "file": "assets/ibm-plex-mono-latin-400-normal-DMJ8VG8y.woff2",
+    "src": "node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-400-normal.woff2"
+  },
+  "node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-500-normal.woff": {
+    "file": "assets/ibm-plex-mono-latin-500-normal-CB9ihrfo.woff",
+    "src": "node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-500-normal.woff"
+  },
+  "node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-500-normal.woff2": {
+    "file": "assets/ibm-plex-mono-latin-500-normal-DSY6xOcd.woff2",
+    "src": "node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-500-normal.woff2"
+  },
+  "node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-cyrillic-400-normal.woff": {
+    "file": "assets/ibm-plex-sans-cyrillic-400-normal-BTotfTJu.woff",
+    "src": "node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-cyrillic-400-normal.woff"
+  },
+  "node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-cyrillic-400-normal.woff2": {
+    "file": "assets/ibm-plex-sans-cyrillic-400-normal-DZqxrq2p.woff2",
+    "src": "node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-cyrillic-400-normal.woff2"
+  },
+  "node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-cyrillic-500-normal.woff": {
+    "file": "assets/ibm-plex-sans-cyrillic-500-normal-ByOcLdNv.woff",
+    "src": "node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-cyrillic-500-normal.woff"
+  },
+  "node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-cyrillic-500-normal.woff2": {
+    "file": "assets/ibm-plex-sans-cyrillic-500-normal-CocWQlwt.woff2",
+    "src": "node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-cyrillic-500-normal.woff2"
+  },
+  "node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-cyrillic-600-normal.woff": {
+    "file": "assets/ibm-plex-sans-cyrillic-600-normal-BGq0mW3O.woff",
+    "src": "node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-cyrillic-600-normal.woff"
+  },
+  "node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-cyrillic-600-normal.woff2": {
+    "file": "assets/ibm-plex-sans-cyrillic-600-normal-71GNu3SW.woff2",
+    "src": "node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-cyrillic-600-normal.woff2"
+  },
+  "node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-400-normal.woff": {
+    "file": "assets/ibm-plex-sans-latin-400-normal-CYLoc0-x.woff",
+    "src": "node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-400-normal.woff"
+  },
+  "node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-400-normal.woff2": {
+    "file": "assets/ibm-plex-sans-latin-400-normal-CDDApCn2.woff2",
+    "src": "node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-400-normal.woff2"
+  },
+  "node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-500-normal.woff": {
+    "file": "assets/ibm-plex-sans-latin-500-normal-BgVn5rGT.woff",
+    "src": "node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-500-normal.woff"
+  },
+  "node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-500-normal.woff2": {
+    "file": "assets/ibm-plex-sans-latin-500-normal-6ng42L7E.woff2",
+    "src": "node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-500-normal.woff2"
+  },
+  "node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-600-normal.woff": {
+    "file": "assets/ibm-plex-sans-latin-600-normal-Cu4Hd6ag.woff",
+    "src": "node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-600-normal.woff"
+  },
+  "node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-600-normal.woff2": {
+    "file": "assets/ibm-plex-sans-latin-600-normal-CuJfVYMP.woff2",
+    "src": "node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-600-normal.woff2"
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-DvHItrnP.css",
+    "name": "app",
+    "names": [
+      "app.css"
+    ],
+    "src": "resources/css/app.css",
+    "isEntry": true,
+    "assets": [
+      "assets/chakra-petch-latin-500-normal-BR1ody1F.woff2",
+      "assets/chakra-petch-latin-500-normal-CnUQnZ4D.woff",
+      "assets/chakra-petch-latin-600-normal-DVQm9bgb.woff2",
+      "assets/chakra-petch-latin-600-normal-DQKfcdKo.woff",
+      "assets/chakra-petch-latin-700-normal-CnDBPjkL.woff2",
+      "assets/chakra-petch-latin-700-normal-D1s_c2du.woff",
+      "assets/ibm-plex-sans-latin-400-normal-CDDApCn2.woff2",
+      "assets/ibm-plex-sans-latin-400-normal-CYLoc0-x.woff",
+      "assets/ibm-plex-sans-cyrillic-400-normal-DZqxrq2p.woff2",
+      "assets/ibm-plex-sans-cyrillic-400-normal-BTotfTJu.woff",
+      "assets/ibm-plex-sans-latin-500-normal-6ng42L7E.woff2",
+      "assets/ibm-plex-sans-latin-500-normal-BgVn5rGT.woff",
+      "assets/ibm-plex-sans-cyrillic-500-normal-CocWQlwt.woff2",
+      "assets/ibm-plex-sans-cyrillic-500-normal-ByOcLdNv.woff",
+      "assets/ibm-plex-sans-latin-600-normal-CuJfVYMP.woff2",
+      "assets/ibm-plex-sans-latin-600-normal-Cu4Hd6ag.woff",
+      "assets/ibm-plex-sans-cyrillic-600-normal-71GNu3SW.woff2",
+      "assets/ibm-plex-sans-cyrillic-600-normal-BGq0mW3O.woff",
+      "assets/ibm-plex-mono-latin-400-normal-DMJ8VG8y.woff2",
+      "assets/ibm-plex-mono-latin-400-normal-CvHOgSBP.woff",
+      "assets/ibm-plex-mono-cyrillic-400-normal-BSMlKf0J.woff2",
+      "assets/ibm-plex-mono-cyrillic-400-normal-CEL4l2ZJ.woff",
+      "assets/ibm-plex-mono-latin-500-normal-DSY6xOcd.woff2",
+      "assets/ibm-plex-mono-latin-500-normal-CB9ihrfo.woff",
+      "assets/ibm-plex-mono-cyrillic-500-normal-Bq9vWWag.woff2",
+      "assets/ibm-plex-mono-cyrillic-500-normal-Ael50iVv.woff"
+    ]
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-BS_w3VCX.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true
+  }
+}
