@@ -3,6 +3,23 @@
 @php
     $urls = \App\Support\LocaleUrls::forLanguageSwitcher();
     $current = app()->getLocale();
+
+    // Rotate the fixed locale order so the active language sits in the middle slot.
+    $codes = array_keys($urls);
+    $position = array_search($current, $codes, true);
+
+    if ($position !== false) {
+        $count = count($codes);
+        $shift = $position - intdiv($count, 2);
+        $rotated = [];
+
+        for ($slot = 0; $slot < $count; $slot++) {
+            $code = $codes[(($slot + $shift) % $count + $count) % $count];
+            $rotated[$code] = $urls[$code];
+        }
+
+        $urls = $rotated;
+    }
 @endphp
 
 <nav aria-label="{{ __('ui.a11y.language') }}" {{ $attributes->class('flex gap-0.5 rounded-full border border-line bg-bg p-[3px]') }}>

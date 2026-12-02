@@ -34,6 +34,17 @@ class LayoutTest extends TestCase
         }
     }
 
+    public function test_brand_shows_rsg_once_as_the_logo_badge_followed_by_soft(): void
+    {
+        $this->assertFileExists(public_path('images/rsg-logo-wide.png'));
+
+        $content = $this->get('/en/vendors')->assertOk()->getContent();
+        $badge = preg_quote(asset('images/rsg-logo-wide.png'), '~');
+
+        $this->assertSame(2, preg_match_all('~<img src="'.$badge.'"[^>]*alt="RSG"[^>]*>\s*<span class="text-red-text[^"]*">SOFT</span>~', $content));
+        $this->assertDoesNotMatchRegularExpression('~<span>RSG\b~', $content);
+    }
+
     public function test_header_and_sticky_cta_carry_source_param(): void
     {
         foreach (['uz', 'ru', 'en'] as $locale) {
@@ -85,6 +96,28 @@ class LayoutTest extends TestCase
             $this->assertMatchesRegularExpression('~<a href="'.preg_quote(url("/{$locale}/auto-id"), '~').'"\s+hreflang="'.$locale.'"~', $response->getContent());
         }
         $response->assertSee('aria-current="true"', false);
+    }
+
+    public function test_lang_switcher_keeps_the_active_language_in_the_middle(): void
+    {
+        $expected = [
+            'uz' => ['en', 'uz', 'ru'],
+            'ru' => ['uz', 'ru', 'en'],
+            'en' => ['ru', 'en', 'uz'],
+        ];
+
+        foreach ($expected as $locale => $order) {
+            $content = $this->get("/{$locale}/auto-id")->assertOk()->getContent();
+
+            preg_match('~<nav aria-label="'.preg_quote(__('ui.a11y.language', [], $locale), '~').'".*?</nav>~s', $content, $switcher);
+            $this->assertNotEmpty($switcher, $locale);
+
+            preg_match_all('~hreflang="([a-z]{2})"~', $switcher[0], $codes);
+            $this->assertSame($order, $codes[1], $locale);
+
+            preg_match_all('~<a\b[^>]*>~s', $switcher[0], $links);
+            $this->assertStringContainsString('aria-current="true"', $links[0][1], $locale);
+        }
     }
 
     public function test_hreflang_alternates_are_present(): void

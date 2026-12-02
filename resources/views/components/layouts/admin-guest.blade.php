@@ -15,8 +15,8 @@
     <main id="content" class="flex min-h-screen items-center justify-center px-4 py-10">
         <div class="flex w-full max-w-[420px] flex-col gap-6">
             <p class="flex items-center justify-center gap-2.5 font-display text-lg font-bold tracking-[0.04em]">
-                <img src="{{ asset('images/rsg-logo.jpg') }}" width="34" height="34" alt="" class="size-[34px] rounded-md">
-                <span>RSG <span class="text-red-text">SOFT</span></span>
+                <img src="{{ asset('images/rsg-logo-wide.png') }}" width="73" height="34" alt="RSG" class="h-[34px] w-[73px] rounded-md">
+                <span class="text-red-text">SOFT</span>
                 <span class="tag">{{ __('admin.brand_suffix') }}</span>
             </p>
             {{ $slot }}

@@ -91,8 +91,8 @@
             <div class="flex items-center gap-2.5 py-2">
                 {{-- No href on the home page itself: the logo must not reload it. --}}
                 <a @unless (request()->routeIs('home')) href="{{ route('home') }}" aria-label="{{ __('ui.a11y.home_link') }}" @endunless class="flex min-h-12 shrink-0 items-center gap-2 whitespace-nowrap font-display text-base font-bold tracking-[0.04em] no-underline md:gap-2.5 md:text-[1.05rem]">
-                    <img src="{{ asset('images/rsg-logo.jpg') }}" width="34" height="34" alt="" class="size-[34px] rounded-md">
-                    <span>RSG<span class="max-[399px]:hidden"> <span class="text-red-text">SOFT</span></span></span>
+                    <img src="{{ asset('images/rsg-logo-wide.png') }}" width="73" height="34" alt="RSG" class="h-[34px] w-[73px] rounded-md">
+                    <span class="text-red-text max-[399px]:hidden">SOFT</span>
                 </a>
 
                 <nav aria-label="{{ __('ui.a11y.main_navigation') }}" class="ml-6 hidden items-center gap-1 lg:flex">
@@ -190,8 +190,8 @@
         <div class="mx-auto grid max-w-[1160px] gap-8 px-4 py-10 md:grid-cols-2 md:py-12 lg:grid-cols-4">
             <div class="flex flex-col items-start gap-4">
                 <a href="{{ route('home') }}" aria-label="{{ __('ui.a11y.home_link') }}" class="flex min-h-12 items-center gap-2.5 font-display text-lg font-bold tracking-[0.04em] no-underline">
-                    <img src="{{ asset('images/rsg-logo.jpg') }}" width="34" height="34" alt="" loading="lazy" class="size-[34px] rounded-md">
-                    <span>RSG <span class="text-red-text">SOFT</span></span>
+                    <img src="{{ asset('images/rsg-logo-wide.png') }}" width="73" height="34" alt="RSG" loading="lazy" class="h-[34px] w-[73px] rounded-md">
+                    <span class="text-red-text">SOFT</span>
                 </a>
                 <p class="max-w-[32ch] text-muted">{{ __('ui.footer.tagline') }}</p>
                 <x-lang-switcher quiet />

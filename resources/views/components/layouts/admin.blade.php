@@ -47,8 +47,8 @@
            data-open="false" x-bind:data-open="sidebarOpen.toString()" x-bind:inert="! sidebarOpen && ! isDesktop">
         <div class="flex min-h-16 items-center gap-2.5 border-b border-line px-4">
             <a href="{{ route('admin.dashboard') }}" class="flex min-h-12 items-center gap-2.5 font-display text-base font-bold tracking-[0.04em] no-underline">
-                <img src="{{ asset('images/rsg-logo.jpg') }}" width="30" height="30" alt="" class="size-[30px] rounded-md">
-                <span>RSG <span class="text-red-text">SOFT</span></span>
+                <img src="{{ asset('images/rsg-logo-wide.png') }}" width="64" height="30" alt="RSG" class="h-[30px] w-[64px] rounded-md">
+                <span class="text-red-text">SOFT</span>
             </a>
             <span class="tag">{{ __('admin.brand_suffix') }}</span>
         </div>
